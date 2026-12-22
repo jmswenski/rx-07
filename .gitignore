@@ -1,3 +1,9 @@
 .DS_Store
 Thumbs.db
 _site/
+.private/
+node_modules/
+SOLUTIONS.md
+WALKTHROUGH.md
+PUZZLES.md
+*.map
