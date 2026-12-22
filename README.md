@@ -18,6 +18,6 @@ Then open http://127.0.0.1:8000/ in a browser.
 
 Edit `index.html`, commit the changes, and push to `main`. The **Deploy to GitHub Pages** workflow publishes the site automatically. It can also be started manually from the repository's Actions tab.
 
-There are no dependencies to install or application build steps. The deployment packages only `index.html` and `.nojekyll`.
+There are no dependencies to install or application build steps. Only the site entry point, `index.html`, is published.
 
 The initial `index.html` is preserved exactly as supplied in `RX-07.zip`, including its embedded font license, styles, and JavaScript.
