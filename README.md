@@ -14,6 +14,16 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 Then open http://127.0.0.1:8000/ in a browser.
 
+## Saved progress
+
+Progress saves automatically in this browser and returns on page load, without an account. Terminal commands:
+
+- `save` confirms the current save.
+- `export` displays a recovery code to keep or transfer to another device.
+- `import <code>` restores a recovery code while retaining existing discoveries.
+
+If browser storage is unavailable, play continues in memory; use `export` before closing the page. Keep a recovery code before clearing browser data or changing site address.
+
 ## Updates and deployment
 
 Generate the standalone production `index.html` from the separately maintained development source, commit the production changes, and push to `main`. The **Deploy to GitHub Pages** workflow publishes the site automatically. It can also be started manually from the repository's Actions tab.
